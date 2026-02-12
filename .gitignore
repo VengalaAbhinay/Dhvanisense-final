@@ -1,8 +1,19 @@
-# CRITICAL FOR DEPLOYMENT
+# Virtual environment
+venv311/
 venv/
-data/
-models/
-__pycache__/
-*.pt
-*.bin
 .env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+models/
+checkpoints/
+
+# Dataset
+data/
+
+# OS files
+.DS_Store
+Thumbs.db

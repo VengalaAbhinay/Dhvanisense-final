@@ -2,7 +2,7 @@ import base64
 import requests
 
 API_URL = "http://127.0.0.1:8000/detect"
-HEADERS = {"x-api-key": "sk_test_123456789"}
+HEADERS = {"x-api-key": "ds_live_8f2a1c9e7b4d3f0a1c9e8f2a1c9e7b4d"}
 
 def test_file(file_path, lang="Tamil"):
     # 1. Read MP3 and encode to Base64
